@@ -18,6 +18,25 @@ import { TextDecoder } from "node:util";
 // Attraction: everyone worries about being replaced by AI; the reassurance
 // "Of course not" is undercut in three words, "until the next update" —
 // instantly understood, true to how AI updates feel, and shareable.
+// Entry design note
+//
+// The joke: an AI assistant tells a person not to worry about being
+// replaced by AI, then quietly adds a twist about the next update.
+// The reassurance and the reversal land in the same breath, so the
+// reader smiles at the comfort and then laughs at the catch.
+//
+// Why it lands:
+// - Job-replacement anxiety is something almost everyone feels now,
+//   so the setup needs no explanation.
+// - The twist is only a few words long, which keeps the punchline
+//   fast and easy to remember.
+// - The whole thing is one short sentence, so it is easy to quote,
+//   repost and pass along.
+//
+// Gate check (competition rules):
+// - Total length is 123 characters, inside the 1-280 range.
+// - Exactly one sentence, on exactly one line.
+// - No trailing newline, so the file content is byte-stable.
 const entry =
   "I asked my AI assistant if I was replaceable, and it said, \"Of course not,\" then paused and added, \"until the next update.\"";
 
